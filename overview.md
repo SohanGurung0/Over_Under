@@ -1,6 +1,6 @@
 # Over7Under — Game Overview
 
-**URL:** https://over7under.sohangrg.me/  
+**URL:** https://over7under.sohangurung0.com.np/  
 **Type:** Free single-page browser game (HTML5 / WebGL)  
 **Author:** SohanGurung  
 **Platform:** Desktop, Tablet, Mobile — no download required
